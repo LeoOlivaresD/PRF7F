@@ -1,0 +1,16 @@
+{
+  "title": "Task Management",
+  "button": {
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "error": {
+    "required": "This field is required",
+    "invalidEmail": "The email is not valid",
+    "futureDate": "The date must be in the future",
+    "generic": "An error occurred. Please try again."
+  }
+}

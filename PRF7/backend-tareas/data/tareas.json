@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombreResponsable": "María González",
+    "descripcionTarea": "Revisar documentación del proyecto",
+    "correoElectronico": "juan.perez@example.com",
+    "fechaPlazo": "2026-02-18T09:00:00",
+    "fechaCreacion": "2026-02-17T03:01:19.380Z",
+    "ejecutada": false
+  },
+  {
+    "id": 2,
+    "nombreResponsable": "Mario Benitez",
+    "descripcionTarea": "Acompañar",
+    "correoElectronico": "mario.benitez@example.com",
+    "fechaPlazo": "2026-02-17T08:00:00",
+    "fechaCreacion": "2026-02-17T00:21:14.840-03:00",
+    "ejecutada": false
+  },
+  {
+    "id": 4,
+    "nombreResponsable": "María González",
+    "descripcionTarea": "tarea para maría",
+    "correoElectronico": "maria@test.com",
+    "fechaPlazo": "2026-02-19T17:24",
+    "fechaCreacion": "2026-02-17T02:22:01.275-03:00",
+    "ejecutada": false
+  },
+  {
+    "id": 5,
+    "nombreResponsable": "test",
+    "descripcionTarea": "test",
+    "correoElectronico": "test@test.com",
+    "fechaPlazo": "2026-02-18T16:24",
+    "fechaCreacion": "2026-02-17T02:22:26.508-03:00",
+    "ejecutada": false
+  },
+  {
+    "id": 6,
+    "nombreResponsable": "test",
+    "descripcionTarea": "test",
+    "correoElectronico": "test@test.com",
+    "fechaPlazo": "2026-02-21T12:07",
+    "fechaCreacion": "2026-02-17T22:05:38.023-03:00",
+    "ejecutada": false
+  },
+  {
+    "id": 7,
+    "nombreResponsable": "test2",
+    "descripcionTarea": "test2",
+    "correoElectronico": "test2@test.com",
+    "fechaPlazo": "2026-02-20T14:09",
+    "fechaCreacion": "2026-02-17T22:05:55.794-03:00",
+    "ejecutada": false
+  }
+]

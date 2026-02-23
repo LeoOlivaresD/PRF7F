@@ -1,0 +1,16 @@
+{
+  "title": "Gestión de Tareas",
+  "button": {
+    "create": "Crear",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "save": "Guardar"
+  },
+  "error": {
+    "required": "Este campo es obligatorio",
+    "invalidEmail": "El correo electrónico no es válido",
+    "futureDate": "La fecha debe ser futura",
+    "generic": "Ha ocurrido un error. Por favor, intenta nuevamente."
+  }
+}

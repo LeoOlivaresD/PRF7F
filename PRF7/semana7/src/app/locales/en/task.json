@@ -1,0 +1,40 @@
+{
+  "title": "Task List",
+  "createTitle": "Create New Task",
+  "editTitle": "Edit Task",
+  "label": {
+    "responsible": "Responsible Name",
+    "description": "Task Description",
+    "email": "Email Address",
+    "deadline": "Deadline",
+    "executed": "Executed",
+    "responsiblePrefix": "Responsible:",
+    "emailPrefix": "Email:",
+    "deadlinePrefix": "Deadline:"
+  },
+  "placeholder": {
+    "enterName": "Enter the responsible person's name",
+    "enterDescription": "Describe the task to be done",
+    "enterEmail": "example@email.com",
+    "selectDate": "Select a date"
+  },
+  "status": {
+    "pending": "Pending",
+    "completed": "Executed",
+    "saving": "Saving..."
+  },
+  "message": {
+    "noTasks": "No tasks available.",
+    "loading": "Loading tasks...",
+    "taskCreated": "Task created successfully",
+    "taskUpdated": "Task updated successfully",
+    "taskDeleted": "Task deleted successfully"
+  },
+  "error": {
+    "responsibleRequired": "Responsible name is required",
+    "descriptionRequired": "Task description is required",
+    "invalidEmail": "Invalid email",
+    "deadlineRequired": "Deadline is required",
+    "futureDate": "The deadline must be in the future."
+  }
+}
